@@ -1,5 +1,3 @@
-# Workshop Collaboration
-
 ## Group Google docs
 
 Please access the google doc you've been assigned according to your group number below. 
