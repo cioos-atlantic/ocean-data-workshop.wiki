@@ -18,7 +18,9 @@ It may be necessary to join a google meet call to review some things. If this do
 
 https://meet.google.com/mbo-ripu-rpb
 
+## Contact
 
+If there are files to review during or following the workshop, they can be sent to me at jcullis@cioosatlantic.ca.
 
 
 
